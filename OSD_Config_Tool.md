@@ -10,4 +10,4 @@ Our friends from MinimOSD-Extra's project gave us some awesome contributions mak
 <br>
 You can download it from our <a href='http://code.google.com/p/arducam-osd/downloads/list'>Download Section</a>.<br>
 <br>
-<a href='http://arducam-osd.googlecode.com/svn/wiki/images/frmv2/0.PNG'>http://arducam-osd.googlecode.com/svn/wiki/images/frmv2/0.PNG</a>
+[[images/0.PNG]]
