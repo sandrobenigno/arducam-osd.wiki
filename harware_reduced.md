@@ -15,4 +15,4 @@
 
 **This will be the smallest approach (right):**
 
-![http://arducam-osd.googlecode.com/svn/wiki/images/boards_reduction.jpg](http://arducam-osd.googlecode.com/svn/wiki/images/boards_reduction.jpg)
+[[images/boards_reduction.jpg]]
