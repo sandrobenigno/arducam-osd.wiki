@@ -2,7 +2,7 @@
 
 [[MinimOSD|https://store.3drobotics.com/products/apm-minimosd-rev-1-1]] is a super-tiny board designed by 3DRobotics. It's all you need to get OSD telemetry data from ArduPilot Mega. Just connect your FPV camera and a video link and you're ready to fly with instruments on screen.
 
-![[images/MinimOSD.jpg|images/MinimOSD.jpg]]
+[[images/MinimOSD.jpg|images/MinimOSD.jpg]]
 
 It's intended to be a dedicated APM telemetry video output.
 So, it reads [[MAVLink|http://qgroundcontrol.org/mavlink/start]] messages from its RX and request rates from APM if you connect its TX to ArduPilot "telem" port.
