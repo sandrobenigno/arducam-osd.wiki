@@ -1,4 +1,4 @@
-![http://arducam-osd.googlecode.com/svn/wiki/images/banner.jpg](http://arducam-osd.googlecode.com/svn/wiki/images/banner.jpg)
+![[images/banner.jpg|images/banner.jpg]]
 
 The project is about providing camera solutions for UAV projects as telemetry over OSD and/or camera control, etc.
 As the project is based on Arduino, it can be hacked to fit many other applications.
@@ -7,7 +7,7 @@ Your support is highly appreciated: <a href='https://www.paypal.com/cgi-bin/webs
 <br><br>
 <h2>MinimOSD - The first product based on ArduCAM OSD Project</h2>
 
-<img src='http://arducam-osd.googlecode.com/svn/wiki/images/MinimOSD.jpg' />
+<img src='images/MinimOSD.jpg' />
 
 <br>
 <b><a href='minimosd.md'>MinimOSD:</a></b> is a product board from DIYDrones and 3DRobotics which provides OSD telemetry out-of-the-box to <a href='http://code.google.com/p/ardupilot-mega/wiki/home'>ArduPilot Mega</a>.<br>
