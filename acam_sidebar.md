@@ -7,7 +7,7 @@
   * **Products**
   * MinimOSD
     * [[Introduction|minimosd]]
-    * [Quick Installation Guide|How_to_start_minim]]
+    * [[Quick Installation Guide|How_to_start_minim]]
     * [[Specific Hardware Setup|Specific_Hardware_Diagrams]]
     * [[Using with a GCS|GCS_usage]]
     * [[OSD Config Tool|OSD_Config_Tool]]
@@ -76,4 +76,4 @@
   * [[Status and Goals|project_goals]]
 
 <br />
-<a href='Hidden comment: http://arducam-osd.googlecode.com/svn/wiki/images/OS_banner.jpg'></a>
+<img src='images/OS_banner.jpg' />

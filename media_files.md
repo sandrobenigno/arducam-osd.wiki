@@ -1,17 +1,13 @@
 # See it working! #
-<a href='Hidden comment: 
-The APM that is mentioned at the end of video bellow is the awesome UAV platform [http://code.google.com/p/ardupilot-mega/wiki/home?tm=6 ArduPilot Mega].
 
-!ArduPilot Mega is the UAV platform used to control flying robots like !ArduPlane and !ArduCopter.
-'></a>
+The APM that is mentioned at the end of video bellow is the awesome UAV platform [[ArduPilot Mega|https://github.com/ArduPilot/ardupilot]], witch is the UAV platform used to control flying robots like **ArduPlane** and **ArduCopter**.
 
 ## OSD Solution ##
 
 MAVLink data is coming out from ArduPilot Mega telemetry port and updating OSD panels in flight.
-Flight record from André Kjellstrup using [MinimOSD](minimosd.md).
+Flight record from André Kjellstrup using [[MinimOSD|minimosd]].
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=gD1JAz4oEDI' target='_blank'><img src='http://img.youtube.com/vi/gD1JAz4oEDI/0.jpg' width='425' height=344 /></a>
-
 
 
 <a href='Hidden comment: 
