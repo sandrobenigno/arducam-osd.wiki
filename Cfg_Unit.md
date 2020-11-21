@@ -2,7 +2,7 @@
 
 You can set MinimOSD to show units that you re familiar with.
 
-http://arducam-osd.googlecode.com/svn/wiki/images/frmv2/7.PNG
+[[images/7.PNG]]
 
 It can be set to use metric or imperial system.
 
