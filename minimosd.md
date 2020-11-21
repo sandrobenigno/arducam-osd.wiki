@@ -2,10 +2,10 @@
 
 [[MinimOSD|https://store.3drobotics.com/products/apm-minimosd-rev-1-1]] is a super-tiny board designed by 3DRobotics. It's all you need to get OSD telemetry data from ArduPilot Mega. Just connect your FPV camera and a video link and you're ready to fly with instruments on screen.
 
-![[images/MinimOSD.jpg|images/MinimOSD.jpg]]
+[[images/MinimOSD.jpg]]
 
 It's intended to be a dedicated APM telemetry video output.
-So, it reads [[MAVLink|http://qgroundcontrol.org/mavlink/start]] messages from its RX and request rates from APM if you connect its TX to ArduPilot "telem" port.
+So, it reads [[MAVLink|https://mavlink.io]] messages from its RX and request rates from APM if you connect its TX to ArduPilot "telem" port.
 
 Important note: **You cannot connect the OSD when your APM 2 is also connected via USB (they share the same port]].** Make sure you disconnect your USB cable from the APM 2 board before attempting to use the OSD.
 
@@ -16,7 +16,7 @@ It provides an extra clean power line to feed the FPV camera and video link.<br>
 
 The approach is to use two external power sources: 12V from a Lipo Battery and 5V from APM:<br>
 <br>
-<img src='images/DiagramaMinimOSD.jpg' />
+[[images/DiagramaMinimOSD.jpg]]
 
 <b>Raw 12V from Lipo Battery:</b>
 <ul><li>Feeds directly FPV camera and video transmitter.<br>
@@ -27,7 +27,7 @@ The approach is to use two external power sources: 12V from a Lipo Battery and 5
 <br><br>
 <b>Note:</b> Optionally, you can use two solder jumps to "tie" digital and analog lines.<br>
 <br>
-<img src='images/PowerTieMinimOSD.jpg' />
+[[images/PowerTieMinimOSD.jpg]]
 
 MinimOSD has no extra pins exposed, because the concept is "capturing all the needed data from MAVLink".<br>
 E.g.: to show RSSI from RC receiver, that info needs to be on msgs #35 and #36 (RC_CHANNELS "RAW" and "SCALED"]].<br>
