@@ -4,7 +4,7 @@ Stall warning is a configurable warning message.
 
 It can be set in Config. Tool and also from OSD menu.
 
-http://arducam-osd.googlecode.com/svn/wiki/images/frmv2/7.PNG
+[[images/7.PNG]]
 
 Just Set the speed that you want MinimOSD to warn you.
 It is depending on your units of measurement setting.
