@@ -1,1 +1,1 @@
-[Wiki, being recovered from Google Code Archive...]
+[This wiki is being retrieved from the long term storage of Google Code Archive]
