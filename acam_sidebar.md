@@ -1,12 +1,12 @@
   * **ArduCAM OSD Project**
   * [[About this Project|arducam_osd]]
-  * [See it working](media_files.md)
+  * [[See it working|media_files]]
 
 ---
 
   * **Products**
   * MinimOSD
-    * [Introduction](minimosd.md)
+    * [[Introduction|minimosd]]
     * [Quick Installation Guide](How_to_start_minim.md)
     * [Specific Hardware Setup](Specific_Hardware_Diagrams.md)
     * [Using with a GCS](GCS_usage.md)
