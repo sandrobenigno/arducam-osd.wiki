@@ -2,7 +2,7 @@
 
 **MinimOSD won't connect to APM**
 
-This is probably due to outdated firmware that does not support the current MAVLink 1.0 standard used by ArduPlane and ArduCopter. Upgrade your MinimOSD firmware to Version 1.9 or above, which you can find [here](http://code.google.com/p/arducam-osd/downloads/list). Firmware upgrading instructions are [here](http://code.google.com/p/arducam-osd/wiki/Update_Firmware).
+This is probably due to outdated firmware that does not support the current MAVLink 1.0 standard used by ArduPlane and ArduCopter. Upgrade your MinimOSD firmware to Version 1.9 or above, which you can find [here](http://code.google.com/p/arducam-osd/downloads/list). Firmware upgrading instructions are [[here|Cfg_Update_Firmware]].
 
 
 **Video overlay presenting fuzzy and not well formed chars**
