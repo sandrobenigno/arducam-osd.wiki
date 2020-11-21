@@ -12,7 +12,7 @@ It's pretty simple:
 
 **Power connection:** You can attach a battery to VIN power line (up to 12V). There is a tinny ON/OFF switch to enable/disable battery power. Alternatively, you can just feed the board by 5V power line. You can also use the USART FTDI interface to feed the board.
 
-![http://arducam-osd.googlecode.com/svn/wiki/images/PinMap.jpg](http://arducam-osd.googlecode.com/svn/wiki/images/PinMap.jpg)
+[[images/PinMap.jpg]]
 
 After wire it up, all you'll need to do is checkout the trunk from ArduCam OSD [source code](http://code.google.com/p/arducam-osd/source/checkout) and follow the instructions below:
 
