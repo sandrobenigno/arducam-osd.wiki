@@ -5,7 +5,7 @@
 
 This board has being projected to be a DIY board very hackable and customizable to provide OSD and USB host. And the best part: it already has an Arduino based circuitry controlling the dedicated chips and give you access to everything.
 
-[[images/ArduCamOSD_bootloader_pic.jpg]]
+[[images/ArduCamOSD_bootloader_pic.jpg]]<br>
 Designed by Sandro Benigno and routed by Jordi Munõz.
 The board has just: 56 x 34 x 10mm (W x L x D).
 
