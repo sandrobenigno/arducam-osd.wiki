@@ -1,5 +1,5 @@
   * **ArduCAM OSD Project**
-  * [[About this Project|arducam_osd.md]]
+  * [[About this Project|arducam_osd]]
   * [See it working](media_files.md)
 
 ---
@@ -63,7 +63,7 @@
     * [Troubleshooting](Troubleshooting.md)
     * [FAQ](MinimFAQ.md)
     * [Setup from Customers](Customers_Setup.md)
-  * 
+
 ---
 
   * **Development**
