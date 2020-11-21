@@ -18,4 +18,4 @@
 
 **This is how my current prototype looks like:**
 
-![http://arducam-osd.googlecode.com/svn/wiki/images/arducamosd_wiring.jpg](http://arducam-osd.googlecode.com/svn/wiki/images/arducamosd_wiring.jpg)
+[[images/arducamosd_wiring.jpg]]
