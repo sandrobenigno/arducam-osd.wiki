@@ -7,4 +7,4 @@ Bellow is a picture of a nice solution using a bent 20mm long male pin-headers.<
 <ul><li><b>Upper mirror pins:</b> "TX" from MinimOSD is NOT connected on the APM's telemetry port input.<br>
 </li><li><b>Lower mirror pins:</b> all the four wires are connected to the wireless serial link.</li></ul>
 
-<img src='http://arducam-osd.googlecode.com/svn/wiki/images/Preparing_APM.jpg' />
+[[images/Preparing_APM.jpg]]
