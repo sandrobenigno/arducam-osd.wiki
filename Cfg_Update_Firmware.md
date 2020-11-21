@@ -13,13 +13,13 @@ If you just want to update your OSD board, the easiest way is using released .he
 </li><li>Go to menu <b>Options</b> and select <b>Update Firmware</b>.<br>
 </li><li>Select the desired .hex file (you can download the latest one <a href='http://code.google.com/p/arducam-osd/downloads/list'>here</a>) from your PC and press <b>Open</b>;</li></ol>
 
-<img src='http://arducam-osd.googlecode.com/svn/wiki/images/config_imgs/Serial.jpg' />
+[[images/Serial.jpg]]
 
 When the process starts, you board will reboot and go to the upload process in few seconds.<br>
 If there is a video monitor attached to the OSD, the screen will turn to a blank state.<br>
 You have to observe the loading bar on the bottom of ArduCAM OSD Config screen.<br>
 <br>
-<img src='http://arducam-osd.googlecode.com/svn/wiki/images/config_imgs/UpFirmware.jpg' />
+[[images/UpFirmware.jpg]]
 
 
 <h2>Using Arduino</h2>
