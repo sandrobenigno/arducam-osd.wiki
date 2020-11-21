@@ -5,7 +5,7 @@
 
 This board has being projected to be a DIY board very hackable and customizable to provide OSD and USB host. And the best part: it already has an Arduino based circuitry controlling the dedicated chips and give you access to everything.
 
-![http://arducam-osd.googlecode.com/svn/wiki/images/ArduCamOSD_bootloader_pic.jpg](http://arducam-osd.googlecode.com/svn/wiki/images/ArduCamOSD_bootloader_pic.jpg)
+[[images/ArduCamOSD_bootloader_pic.jpg]]
 Designed by Sandro Benigno and routed by Jordi Munõz.
 The board has just: 56 x 34 x 10mm (W x L x D).
 
@@ -25,9 +25,9 @@ The board has just: 56 x 34 x 10mm (W x L x D).
   * it can drive external peripherals by exposed SPI and the extra digital pins as chip selectors;
   * 6 analog pins exposed to read external sensors (i2c clock and data included);
 
-![http://arducam-osd.googlecode.com/svn/wiki/images/Chips.jpg](http://arducam-osd.googlecode.com/svn/wiki/images/Chips.jpg)
+[[images/Chips.jpg]]
 
-![http://arducam-osd.googlecode.com/svn/wiki/images/PinMap.jpg](http://arducam-osd.googlecode.com/svn/wiki/images/PinMap.jpg)
+[[images/PinMap.jpg]]
 
 **OSD Features**
 
