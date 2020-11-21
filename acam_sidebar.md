@@ -1,5 +1,5 @@
   * **ArduCAM OSD Project**
-  * [About this Project](arducam_osd.md)
+  * [[About this Project|arducam_osd.md]]
   * [See it working](media_files.md)
   * 
 ---
