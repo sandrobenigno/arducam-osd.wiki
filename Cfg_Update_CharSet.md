@@ -17,10 +17,10 @@ Since the firmware 2.0 there is a new charset available on the updated Config To
   1. Go to menu **Options** and select **Update CharSet**.
   1. Select the desired .mcm file from your PC and press **Open**;
 
-![http://arducam-osd.googlecode.com/svn/wiki/images/config_imgs/Serial.jpg](http://arducam-osd.googlecode.com/svn/wiki/images/config_imgs/Serial.jpg)
+[[images/Serial.jpg]]
 
 When the process starts, you board will reboot and go to the upload process in few seconds.<br>
 If there is a video monitor attached to the OSD, the screen will show the bootload screen and turn to black.<br>
 You have to observe the loading bar on the bottom of ArduCAM OSD Config screen.<br>
 <br>
-<img src='http://arducam-osd.googlecode.com/svn/wiki/images/config_imgs/UpCharSet.jpg' />
+[[images/UpCharSet.jpg]]
