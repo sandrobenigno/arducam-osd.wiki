@@ -1,1 +1,1 @@
-[ These wiki pages have been retrieved from the long-term storage of the Google Code Archive. ]
+[ These wiki pages have been retrieved from the long-term storage of the Google Code Archive ]
